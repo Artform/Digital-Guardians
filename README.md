@@ -9,3 +9,5 @@ Project Overview: A controlled investigation into the utility of gamification to
 
 
 The goal is to identify new ways to teach in the future. ​
+
+For more information, visit https://wbdigitalguardians.com/
